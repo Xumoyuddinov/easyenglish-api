@@ -42,7 +42,7 @@ def add_words():
         ("Water", "Suv", "I drink water.", "A1"),
         ("Work", "Ishlamoq", "I work every day.", "A1"),
         ("Travel", "Sayohat qilmoq", "I like to travel.", "A1"),
-        ("Change" , "O'zgartirmoq" , "I change my password every day","A2"),
+        ("Change" , "O'zgartirmoq" , "I change my password every day","A1"),
         ("Morning", "Ertalab", "I wake up in the morning.", "A1"),
     ]
 
