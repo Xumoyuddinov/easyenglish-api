@@ -41,8 +41,8 @@ def add_words():
         ("Happy", "Xursand", "She is very happy.", "A1"),
         ("Water", "Suv", "I drink water.", "A1"),
         ("Work", "Ishlamoq", "I work every day.", "A1"),
-        ("Travel", "Sayohat qilmoq", "I like to travel.", "A1")
-        ("Change" , "O'zgartirmoq" , "I change my password every day","A2")
+        ("Travel", "Sayohat qilmoq", "I like to travel.", "A1"),
+        ("Change" , "O'zgartirmoq" , "I change my password every day","A2"),
         ("Morning", "Ertalab", "I wake up in the morning.", "A1"),
     ]
 
